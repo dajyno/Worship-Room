@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="crowd" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#25140D"/>
+      <stop offset="50%" stop-color="#4A2717"/>
+      <stop offset="100%" stop-color="#1B100B"/>
+    </linearGradient>
+    <radialGradient id="crowdWarm" cx="45%" cy="30%" r="55%">
+      <stop offset="0%" stop-color="#FFBD79" stop-opacity="0.48"/>
+      <stop offset="60%" stop-color="#FF5A00" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#1B100B" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#crowd)"/>
+  <rect width="800" height="600" fill="url(#crowdWarm)"/>
+  <path d="M0 440 Q200 370 400 420 T800 400 L800 600 L0 600 Z" fill="#140A06" opacity="0.82"/>
+</svg>

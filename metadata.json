@@ -1,0 +1,6 @@
+{
+  "name": "Worship Room",
+  "description": "Worship Room is a family of young believers who gather to intimately experience God in worship, the word and prayers. 2027 tour in Port Harcourt, Owerri, and Lagos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
