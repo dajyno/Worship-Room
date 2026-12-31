@@ -85,10 +85,10 @@ export default function Footer() {
               </a>
 
               <a
-                href={SITE_LINKS.SUBSTACK_URL}
+                href={SITE_LINKS.LINKTREE_URL}
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label="Worship Room newsletter link"
+                aria-label="Worship Room Linktree"
                 className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-white/25 text-[#FBF7F0]/85 transition-colors hover:border-[#FFBD79] hover:text-[#FFBD79] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#FFBD79]"
               >
                 <Link2 className="h-4 w-4" aria-hidden="true" />

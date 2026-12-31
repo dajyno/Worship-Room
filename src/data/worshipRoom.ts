@@ -63,7 +63,8 @@ export const SITE_LINKS = {
     'https://docs.google.com/forms/d/e/1FAIpQLSfaySb8JjnLGM3gCnTh7ZcpHyVoiXcleYVWJchW41395FFBMw/viewform?usp=header',
   SUBSTACK_URL: 'https://open.substack.com/pub/worshiproom',
   FIRST_LETTER_URL: 'https://worshiproom.substack.com/p/the-room-letter',
-  CONTACT_EMAIL: 'hello@theworshiproom.org',
+  LINKTREE_URL: 'https://linktr.ee/worship_roomcommunity',
+  CONTACT_EMAIL: 'worshiproomcommunity@gmail.com',
   CONTACT_PHONE: '+234 905 800 9328',
   CONTACT_PHONE_HREF: 'tel:+2349058009328',
   EDITION_1_VIDEO_URL: 'https://youtu.be/ixuPabN_YJk?si=cR3aaeFvL6P6PKnm',
@@ -115,9 +116,14 @@ export const HERO_CONTENT = {
   scriptureText:
     'We gather to stir one another up in love and good works, not neglecting the gathering of the saints.',
   scriptureLines: [
-    'We gather to stir one another up in love',
-    'and good works, not neglecting the',
-    'gathering of the saints.',
+    'We gather to stir one another up in love and',
+    'good works, not neglecting the gathering of the',
+    'saints.',
+  ],
+  mobileScriptureLines: [
+    'We gather to stir one another up in love and',
+    'good works, not neglecting the gathering of',
+    'the saints.',
   ],
   metrics: [
     { value: 'Since 2021', caption: 'Born in one small room' },
@@ -194,8 +200,8 @@ export const ABOUT_VISION_CONTENT = {
   ],
   quote: 'To stir one another up in love and good works.',
   founder: {
-    initials: 'PU',
-    name: 'Peace Uchechi',
+    initials: 'UP',
+    name: 'Uchechi Peace',
     role: 'Founder and convener',
   },
   visionHeading: 'Our vision',

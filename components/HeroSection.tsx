@@ -15,7 +15,7 @@ export default function HeroSection() {
             src={MEDIA_ASSETS.HERO_IMAGE_URL}
             alt={MEDIA_ASSETS.HERO_IMAGE_ALT}
             className="h-full w-full"
-            imgClassName="object-cover object-center"
+            imgClassName="object-cover object-[78%_center] lg:object-center"
           />
           <div
             aria-hidden="true"
@@ -23,7 +23,7 @@ export default function HeroSection() {
           />
         </div>
 
-        <div className="relative z-10 mx-auto w-full max-w-7xl px-6 pt-20 pb-8 lg:px-10 lg:pt-[292px] lg:pb-8">
+        <div className="relative z-10 mx-auto w-full max-w-7xl px-6 pt-44 pb-8 sm:pt-48 lg:px-10 lg:pt-[292px] lg:pb-8">
           {/* Split 88px Desktop Headline */}
           <h1 className="max-w-5xl font-display text-5xl font-bold leading-[0.98] tracking-[-0.03em] text-white sm:text-7xl lg:text-[88px]">
             <span className="block">{HERO_CONTENT.headlineLead}</span>
@@ -47,19 +47,19 @@ export default function HeroSection() {
                   </Fragment>
                 ))}
               </p>
-              <div className="mt-8 flex flex-wrap items-center gap-4">
+              <div className="mt-7 flex flex-nowrap items-center gap-3 sm:mt-8 sm:flex-wrap sm:gap-4">
                 <a
                   href={SITE_LINKS.YOUTUBE_CHANNEL_URL}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex min-h-[46px] items-center justify-center rounded-full bg-[#FFBD79] px-7 py-3 text-sm font-semibold text-[#1B100B] transition-colors hover:bg-[#ffca94] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#FFBD79] whitespace-nowrap shrink-0"
+                  className="inline-flex min-h-[46px] flex-1 items-center justify-center rounded-full bg-[#FFBD79] px-4 py-3 text-[13px] font-semibold text-[#1B100B] transition-colors hover:bg-[#ffca94] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#FFBD79] whitespace-nowrap sm:flex-none sm:px-7 sm:text-sm"
                 >
                   {HERO_CONTENT.primaryCta}
                 </a>
                 <button
                   type="button"
                   onClick={() => smoothScrollToId('#partner')}
-                  className="inline-flex min-h-[46px] items-center justify-center rounded-full border border-white/45 px-7 py-3 text-sm font-semibold text-white transition-colors hover:border-white hover:bg-white/10 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white whitespace-nowrap shrink-0"
+                  className="inline-flex min-h-[46px] flex-1 items-center justify-center rounded-full border border-white/45 px-4 py-3 text-[13px] font-semibold text-white transition-colors hover:border-white hover:bg-white/10 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white whitespace-nowrap sm:flex-none sm:px-7 sm:text-sm"
                 >
                   {HERO_CONTENT.secondaryCta}
                 </button>
@@ -67,20 +67,22 @@ export default function HeroSection() {
             </div>
 
             <div className="lg:col-span-5 lg:flex lg:justify-end">
-              <div className="w-full max-w-md rounded-xl border border-white/12 bg-[#251522]/86 p-6 backdrop-blur-md sm:w-fit">
+              <div className="w-full max-w-md rounded-xl border border-white/12 bg-[#251522]/86 px-4 py-4 backdrop-blur-md sm:w-fit sm:p-6">
                 <p className="text-[11px] font-semibold tracking-[0.14em] text-[#FFBD79]">
                   {HERO_CONTENT.scriptureRef}
                 </p>
-                <p className="mt-2.5 text-[14px] leading-relaxed text-[#FBF7F0]/90">
-                  {HERO_CONTENT.scriptureLines.map((line, index) => (
-                    <Fragment key={line}>
+                <p className="mt-2.5 text-[clamp(10.5px,3.1vw,13.5px)] leading-[1.55] text-[#FBF7F0]/90 sm:hidden">
+                  {HERO_CONTENT.mobileScriptureLines.map((line) => (
+                    <span key={line} className="block whitespace-nowrap">
                       {line}
-                      {index < HERO_CONTENT.scriptureLines.length - 1 && (
-                        <>
-                          <br className="hidden sm:inline" />{' '}
-                        </>
-                      )}
-                    </Fragment>
+                    </span>
+                  ))}
+                </p>
+                <p className="mt-2.5 hidden text-[13.5px] leading-[1.55] text-[#FBF7F0]/90 sm:block">
+                  {HERO_CONTENT.scriptureLines.map((line) => (
+                    <span key={line} className="block whitespace-nowrap">
+                      {line}
+                    </span>
                   ))}
                 </p>
               </div>

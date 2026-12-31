@@ -131,7 +131,7 @@ export default function PartnershipSection() {
             <div
               role="tablist"
               aria-label="Partnership options"
-              className="grid grid-cols-1 gap-3 sm:grid-cols-3"
+              className="grid grid-cols-3 gap-2 sm:gap-3"
             >
               {PARTNERSHIP_CONTENT.tabs.map((tab) => {
                 const isActive = activeTab === tab.id;
@@ -144,16 +144,16 @@ export default function PartnershipSection() {
                     aria-selected={isActive}
                     aria-controls={`partner-panel-${tab.id}`}
                     onClick={() => setActiveTab(tab.id)}
-                    className={`flex min-h-[82px] flex-col items-start justify-between rounded-2xl border p-4 text-left transition-all duration-150 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#FF5A00] ${
+                    className={`flex min-h-[82px] flex-col items-start justify-between rounded-2xl border p-3 text-left transition-all duration-150 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#FF5A00] sm:p-4 ${
                       isActive
                         ? 'border-[#1B100B] bg-[#1B100B] text-white shadow-sm'
                         : 'border-[#E6DACB] bg-white text-[#1B100B] hover:border-[#FF9A00]'
                     }`}
                   >
-                    <span className="font-display text-xl font-bold tabular-nums text-[#FF9A00]">
+                    <span className="font-display text-lg font-bold tabular-nums text-[#FF9A00] sm:text-xl">
                       {tab.step}
                     </span>
-                    <span className="mt-1.5 font-display text-sm font-semibold leading-snug">
+                    <span className="mt-1.5 font-display text-[11.5px] font-semibold leading-snug sm:text-sm">
                       {tab.label}
                     </span>
                   </button>
@@ -200,18 +200,29 @@ export default function PartnershipSection() {
                           return (
                             <div
                               key={row.key}
-                              className="flex flex-wrap items-center justify-between gap-3 py-3.5 first:pt-0 last:pb-0"
+                              className="flex flex-nowrap items-center justify-between gap-3 py-3.5 first:pt-0 last:pb-0"
                             >
-                              <div>
+                              <div className="min-w-0 flex-1">
                                 <dt className="text-xs font-medium text-[#1B100B]/60">
                                   {row.label}
                                 </dt>
                                 <dd
-                                  className={`mt-0.5 font-display text-base font-bold text-[#1B100B] sm:text-lg ${
+                                  className={`mt-0.5 font-display text-base font-bold leading-snug text-[#1B100B] sm:text-lg ${
                                     row.mono ? 'tabular-nums tracking-wide' : ''
                                   }`}
                                 >
-                                  {row.value}
+                                  {row.key === 'accountName' ? (
+                                    <>
+                                      <span className="block sm:inline">
+                                        The Worship room
+                                      </span>{' '}
+                                      <span className="block sm:inline">
+                                        Ministry
+                                      </span>
+                                    </>
+                                  ) : (
+                                    row.value
+                                  )}
                                 </dd>
                               </div>
 

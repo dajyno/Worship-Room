@@ -42,12 +42,12 @@ export default function NewsletterSection() {
               ))}
             </p>
 
-            <div className="mt-6 flex flex-wrap items-center gap-3">
+            <div className="mt-6 flex flex-nowrap items-center gap-2 sm:gap-3">
               <a
                 href={SITE_LINKS.FIRST_LETTER_URL}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="brand-gradient inline-flex min-h-[44px] items-center justify-center rounded-full px-6 py-2.5 text-[13.5px] font-semibold text-[#1B100B] shadow-sm transition-transform duration-150 hover:scale-[1.02] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#FF5A00] whitespace-nowrap shrink-0"
+                className="brand-gradient inline-flex min-h-[44px] flex-1 items-center justify-center rounded-full px-3 py-2.5 text-[11.5px] font-semibold text-[#1B100B] shadow-sm transition-transform duration-150 hover:scale-[1.02] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#FF5A00] whitespace-nowrap sm:flex-none sm:px-6 sm:text-[13.5px]"
               >
                 {NEWSLETTER_CONTENT.primaryCta}
               </a>
@@ -56,7 +56,7 @@ export default function NewsletterSection() {
                 href={SITE_LINKS.SUBSTACK_URL}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex min-h-[44px] items-center justify-center rounded-full border border-[#FF9A00] bg-[#FFF8EE]/90 px-6 py-2.5 text-[13.5px] font-semibold text-[#1B100B] transition-colors hover:bg-[#FFF0D8] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#FF5A00] whitespace-nowrap shrink-0"
+                className="inline-flex min-h-[44px] flex-1 items-center justify-center rounded-full border border-[#FF9A00] bg-[#FFF8EE]/90 px-3 py-2.5 text-[11.5px] font-semibold text-[#1B100B] transition-colors hover:bg-[#FFF0D8] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#FF5A00] whitespace-nowrap sm:flex-none sm:px-6 sm:text-[13.5px]"
               >
                 {NEWSLETTER_CONTENT.secondaryCta}
               </a>
