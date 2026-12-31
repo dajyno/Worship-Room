@@ -56,7 +56,8 @@ export interface BankTransferDetails {
 
 export const SITE_LINKS = {
   YOUTUBE_CHANNEL_URL: 'https://www.youtube.com/watch?v=HwQ8FQnzc5k',
-  WHATSAPP_URL: 'https://chat.whatsapp.com/worshiproom-community-placeholder',
+  WHATSAPP_URL:
+    'https://chat.whatsapp.com/Lb5FqEXqfJD20C5Z0ticVD?s=cl&p=i&iam=2',
   INSTAGRAM_URL: 'https://www.instagram.com/_theworshiproom/',
   INSTAGRAM_HANDLE: '@_theworshiproom',
   PARTNERSHIP_FORM_URL:
