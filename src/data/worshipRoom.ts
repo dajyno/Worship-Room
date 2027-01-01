@@ -338,7 +338,7 @@ export const PARTNERSHIP_CONTENT = {
     { id: 'sponsor', step: '03', label: 'Sponsor a gathering' },
   ] as const,
   giveOnce: {
-    heading: 'Send a gift by bank transfer',
+    heading: 'Build the room where people meet God',
     subcopy:
       "Partner with us to bring Worship Room to Port Harcourt, Owerri or Lagos in 2027. Cover a venue, the sound or a full gathering, and we'll show you what your support made possible.",
     subcopyLines: [
