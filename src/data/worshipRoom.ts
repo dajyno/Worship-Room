@@ -84,8 +84,8 @@ export const MEDIA_ASSETS = {
   LOGO_LIGHT_URL: '',
   HERO_IMAGE_URL: '/assets/aistudio/WR_SITE_d43da8ac.png',
   HERO_IMAGE_ALT: 'Young believers gathered in heartfelt worship at Worship Room',
-  ABOUT_OUTREACH_IMAGE_URL: '/images/Uchechi Peace.jpeg',
-  ABOUT_OUTREACH_IMAGE_ALT: 'Peace Uchechi holding a Worship Room sign outdoors',
+  ABOUT_OUTREACH_IMAGE_URL: '/images/uchechi-peace-web.jpg',
+  ABOUT_OUTREACH_IMAGE_ALT: 'Uchechi Peace holding a Worship Room sign outdoors',
   COMMUNITY_BACKDROP_IMAGE_URL: '/images/Seat.png',
   COMMUNITY_BACKDROP_IMAGE_ALT: 'Worship Room believers connecting in fellowship between gatherings',
   PARTNER_CROWD_IMAGE_URL: '/images/Stand.png',
@@ -178,7 +178,7 @@ export const ABOUT_VISION_CONTENT = {
   headingLine2: 'closer to God.',
   paragraphs: [
     'We are a vibrant community of young believers passionate about spreading the Gospel of Jesus Christ through worship, prayer and the Word.',
-    'Peace Uchechi founded Worship Room in 2021 from an intimate worship gathering. It has grown into a movement that draws thousands of young people hungry for genuine intimacy with God and healing.',
+    'Uchechi Peace founded Worship Room in 2021 from an intimate worship gathering. It has grown into a movement that draws thousands of young people hungry for genuine intimacy with God and healing.',
     'We exist to build a community where people can freely experience God’s love, share their struggles and worship without pretence or pressure.',
   ],
   paragraphLines: [
@@ -188,7 +188,7 @@ export const ABOUT_VISION_CONTENT = {
       'Word.',
     ],
     [
-      'Peace Uchechi founded Worship Room in 2021 from an intimate',
+      'Uchechi Peace founded Worship Room in 2021 from an intimate',
       'worship gathering. It has grown into a movement that draws',
       'thousands of young people hungry for genuine intimacy with God and',
       'healing.',

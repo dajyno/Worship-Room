@@ -18,7 +18,7 @@ export default function AboutVisionSection() {
                 alt={MEDIA_ASSETS.ABOUT_OUTREACH_IMAGE_ALT}
                 placeholderNote="Photo placeholder · Outreach & community"
                 className="h-full w-full"
-                imgClassName="object-center scale-[1.8] origin-[50%_58%]"
+                imgClassName="object-[50%_42%]"
               />
             </div>
           </div>
