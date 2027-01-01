@@ -71,7 +71,7 @@ export default function AboutVisionSection() {
         </div>
 
         {/* Bottom split layout: Our vision */}
-        <div className="mt-16 grid grid-cols-1 gap-10 border-t border-[#1B100B]/10 pt-16 lg:mt-24 lg:grid-cols-2 lg:gap-12 lg:pt-20">
+        <div className="mt-12 grid grid-cols-1 gap-8 lg:mt-16 lg:grid-cols-2 lg:gap-12">
           <div>
             <h3 className="font-display text-2xl font-bold tracking-tight text-[#1B100B] sm:text-3xl">
               {ABOUT_VISION_CONTENT.visionHeading}
