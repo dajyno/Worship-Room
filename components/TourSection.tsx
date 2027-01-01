@@ -6,7 +6,7 @@ export default function TourSection() {
   return (
     <section
       id="events"
-      className="scroll-mt-20 bg-white py-20 lg:py-28"
+      className="scroll-mt-20 bg-white pt-14 pb-10 sm:py-16 lg:py-28"
     >
       <div className="mx-auto max-w-7xl px-6 lg:px-10">
         <div>

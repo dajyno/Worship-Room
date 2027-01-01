@@ -144,7 +144,7 @@ export default function PartnershipSection() {
                     aria-selected={isActive}
                     aria-controls={`partner-panel-${tab.id}`}
                     onClick={() => setActiveTab(tab.id)}
-                    className={`flex min-h-[82px] flex-col items-start justify-between rounded-2xl border p-3 text-left transition-all duration-150 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#FF5A00] sm:p-4 ${
+                    className={`flex min-h-[82px] flex-col items-start justify-start rounded-2xl border p-3 text-left transition-all duration-150 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#FF5A00] sm:p-4 ${
                       isActive
                         ? 'border-[#1B100B] bg-[#1B100B] text-white shadow-sm'
                         : 'border-[#E6DACB] bg-white text-[#1B100B] hover:border-[#FF9A00]'
@@ -153,7 +153,7 @@ export default function PartnershipSection() {
                     <span className="font-display text-lg font-bold tabular-nums text-[#FF9A00] sm:text-xl">
                       {tab.step}
                     </span>
-                    <span className="mt-1.5 font-display text-[11.5px] font-semibold leading-snug sm:text-sm">
+                    <span className="mt-2 font-display text-[11.5px] font-semibold leading-snug sm:text-sm">
                       {tab.label}
                     </span>
                   </button>
@@ -179,17 +179,7 @@ export default function PartnershipSection() {
                       {PARTNERSHIP_CONTENT.giveOnce.heading}
                     </h3>
                     <p className="mt-2.5 text-sm leading-relaxed text-[#1B100B]/75 sm:text-base">
-                      {PARTNERSHIP_CONTENT.giveOnce.subcopyLines.map((line, idx) => (
-                        <Fragment key={line}>
-                          {line}
-                          {idx <
-                            PARTNERSHIP_CONTENT.giveOnce.subcopyLines.length - 1 && (
-                            <>
-                              <br className="hidden sm:inline" />{' '}
-                            </>
-                          )}
-                        </Fragment>
-                      ))}
+                      {PARTNERSHIP_CONTENT.giveOnce.subcopy}
                     </p>
 
                     <div className="mt-6 rounded-2xl border border-dashed border-[#1B100B]/45 bg-[#FBF7F0] p-5 sm:p-6">

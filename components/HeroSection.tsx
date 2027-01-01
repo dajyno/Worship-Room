@@ -89,11 +89,6 @@ export default function HeroSection() {
             </div>
           </div>
 
-          {/* Subtle bottom divider line tightly positioned below content */}
-          <div className="mt-8 flex items-center">
-            <div className="h-[2px] w-10 bg-[#FF9A00]" aria-hidden="true" />
-            <div className="h-[1px] flex-1 bg-white/20" aria-hidden="true" />
-          </div>
         </div>
       </div>
 

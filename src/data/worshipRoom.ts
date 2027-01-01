@@ -84,7 +84,7 @@ export const MEDIA_ASSETS = {
   LOGO_LIGHT_URL: '',
   HERO_IMAGE_URL: '/assets/aistudio/WR_SITE_d43da8ac.png',
   HERO_IMAGE_ALT: 'Young believers gathered in heartfelt worship at Worship Room',
-  ABOUT_OUTREACH_IMAGE_URL: '/images/Uchechi Peace.png',
+  ABOUT_OUTREACH_IMAGE_URL: '/images/Uchechi Peace.jpeg',
   ABOUT_OUTREACH_IMAGE_ALT: 'Peace Uchechi holding a Worship Room sign outdoors',
   COMMUNITY_BACKDROP_IMAGE_URL: '/images/Seat.png',
   COMMUNITY_BACKDROP_IMAGE_ALT: 'Worship Room believers connecting in fellowship between gatherings',
@@ -94,9 +94,9 @@ export const MEDIA_ASSETS = {
 } as const;
 
 export const NAV_LINKS: NavLinkItem[] = [
+  { label: 'Events', href: '#events' },
   { label: 'About', href: '#about' },
   { label: 'Join', href: '#join' },
-  { label: 'Events', href: '#events' },
   { label: 'Partner', href: '#partner' },
 ];
 
@@ -146,19 +146,19 @@ export const TOUR_2027_CONTENT = {
       id: 'port-harcourt',
       month: 'June',
       city: 'Port Harcourt',
-      description: 'Outdoor worship under open skies.',
+      description: 'Indoor worship in an enclosed space',
       imageSrc: '/images/Port Harcourt.png',
-      imageAlt: 'Port Harcourt outdoor worship gathering under open skies',
+      imageAlt: 'Port Harcourt indoor worship gathering in an enclosed space',
       placeholderNote: 'Photo placeholder · Port Harcourt (June)',
     },
     {
       id: 'owerri',
-      month: 'July',
+      month: 'June',
       city: 'Owerri',
       description: 'An indoor gathering with circular seating.',
       imageSrc: '/images/Owerri.png',
       imageAlt: 'Owerri indoor gathering with circular seating',
-      placeholderNote: 'Photo placeholder · Owerri (July)',
+      placeholderNote: 'Photo placeholder · Owerri (June)',
     },
     {
       id: 'lagos',
@@ -340,11 +340,9 @@ export const PARTNERSHIP_CONTENT = {
   giveOnce: {
     heading: 'Send a gift by bank transfer',
     subcopy:
-      'Your gift goes to the 2027 gatherings in Port Harcourt, Owerri and Lagos: the venues, sound and lighting that let people meet God without distraction.',
+      "Partner with us to bring Worship Room to Port Harcourt, Owerri or Lagos in 2027. Cover a venue, the sound or a full gathering, and we'll show you what your support made possible.",
     subcopyLines: [
-      'Your gift goes to the 2027 gatherings in Port Harcourt, Owerri and',
-      'Lagos: the venues, sound and lighting that let people meet God',
-      'without distraction.',
+      "Partner with us to bring Worship Room to Port Harcourt, Owerri or Lagos in 2027. Cover a venue, the sound or a full gathering, and we'll show you what your support made possible.",
     ],
     bankDetails: {
       accountName: 'The Worship room Ministry',
@@ -378,7 +376,7 @@ export const PARTNERSHIP_CONTENT = {
     selectorLabel: 'Choose a gathering',
     cities: [
       { city: 'Port Harcourt' as TourCityName, month: 'June' },
-      { city: 'Owerri' as TourCityName, month: 'July' },
+      { city: 'Owerri' as TourCityName, month: 'June' },
       { city: 'Lagos' as TourCityName, month: 'October' },
     ],
     defaultCity: 'Lagos' as TourCityName,

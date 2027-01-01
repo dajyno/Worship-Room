@@ -10,7 +10,7 @@ export default function Footer() {
     <footer className="bg-[#1B100B] text-[#FBF7F0]">
       <div className="mx-auto max-w-7xl px-6 py-14 lg:px-10 lg:py-16">
         <div className="grid grid-cols-1 gap-10 md:grid-cols-12 md:gap-8">
-          {/* Left + Middle columns grouped so divider aligns cleanly under the nav column */}
+          {/* Left + Middle columns */}
           <div className="md:col-span-6">
             <div className="flex flex-col justify-between gap-10 sm:flex-row sm:items-start">
               <div>
@@ -47,12 +47,6 @@ export default function Footer() {
                   </a>
                 ))}
               </nav>
-            </div>
-
-            <div className="mt-10 border-t border-white/15 pt-7">
-              <p className="text-[12.5px] text-[#FBF7F0]/60">
-                {FOOTER_CONTENT.copyright}
-              </p>
             </div>
           </div>
 
@@ -95,6 +89,12 @@ export default function Footer() {
               </a>
             </div>
           </div>
+        </div>
+
+        <div className="mt-10 border-t border-white/15 pt-7">
+          <p className="text-[12.5px] text-[#FBF7F0]/60">
+            {FOOTER_CONTENT.copyright}
+          </p>
         </div>
       </div>
     </footer>

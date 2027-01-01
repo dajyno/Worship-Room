@@ -6,29 +6,26 @@ export default function AboutVisionSection() {
   return (
     <section
       id="about"
-      className="scroll-mt-20 overflow-x-clip bg-[#FBF7F0] py-20 lg:py-28"
+      className="scroll-mt-20 overflow-x-clip bg-[#FBF7F0] py-10 sm:py-16 lg:py-28"
     >
       <div className="mx-auto max-w-7xl px-6 lg:px-10">
         {/* Top 50/50 split layout */}
         <div className="grid grid-cols-1 items-stretch gap-10 lg:grid-cols-2 lg:gap-12">
-          <div>
+          <div className="min-w-0">
             <div className="aspect-[4/5] w-full overflow-hidden rounded-2xl border border-[#1B100B]/10 lg:aspect-auto lg:h-full lg:min-h-[520px]">
               <EditorialMedia
                 src={MEDIA_ASSETS.ABOUT_OUTREACH_IMAGE_URL}
                 alt={MEDIA_ASSETS.ABOUT_OUTREACH_IMAGE_ALT}
                 placeholderNote="Photo placeholder · Outreach & community"
                 className="h-full w-full"
-                imgClassName="object-top"
+                imgClassName="object-center scale-[1.8] origin-[50%_58%]"
               />
             </div>
           </div>
 
-          <div className="flex flex-col justify-center">
-            <h2 className="font-display text-3xl font-bold leading-[1.06] tracking-[-0.035em] text-[#1B100B] sm:text-4xl lg:text-[50px] xl:text-[64px]">
-              <span className="block xl:whitespace-nowrap">
-                {ABOUT_VISION_CONTENT.headingLine1}
-              </span>
-              <span className="block">{ABOUT_VISION_CONTENT.headingLine2}</span>
+          <div className="min-w-0 flex flex-col justify-center">
+            <h2 className="font-display text-3xl font-bold leading-[1.08] tracking-[-0.03em] text-[#1B100B] text-balance sm:text-4xl lg:text-[44px] xl:text-[52px]">
+              {ABOUT_VISION_CONTENT.heading}
             </h2>
 
             <div className="mt-6 space-y-4 text-base leading-[1.6] text-[#1B100B]/80 sm:text-[17px]">

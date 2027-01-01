@@ -6,7 +6,7 @@ import {
 
 export default function NewsletterSection() {
   return (
-    <section className="relative overflow-hidden border-y border-[#1B100B]/10 bg-white py-24 lg:py-28">
+    <section className="relative overflow-hidden border-y border-[#1B100B]/10 bg-white py-12 sm:py-16 lg:py-28">
       {/* User-supplied envelope pattern background */}
       <div
         aria-hidden="true"
